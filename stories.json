@@ -1,0 +1,129 @@
+[
+  {
+    "id": "chat-2026-12-02-1",
+    "origin": "chat",
+    "story_date": "2026-12-02",
+    "slot": 1,
+    "title": "Lo que esconde el día 2",
+    "headline": "«Haz lo que te diga Leire»: la grabación que apunta a instrucciones de Sánchez a Bolaños",
+    "summary": "La UCO recoge en un informe remitido al juez Santiago Pedraz una grabación atribuida al empresario Javier Pérez Dolset y fechada entre septiembre y octubre de 2024. En ella, Dolset relata que Pedro Sánchez habría indicado al ministro Félix Bolaños que ejecutara lo que ordenase Leire Díez. La UCO considera que el audio apunta a una posible participación del ministro en algunas acciones del grupo investigado. El entorno de Bolaños negó que el ministro se hubiera reunido con Dolset o conociera a los implicados. La grabación recoge el relato de Dolset y la valoración policial; no acredita por sí sola que Sánchez diera esa instrucción.",
+    "category": "investigacion",
+    "source_name": "Público / EFE",
+    "source_url": "https://www.publico.es/politica/tribunales/uco-apunta-participacion-bolanos-acciones-investigadas-caso-leire.html",
+    "related_sources": [
+      {
+        "name": "Europa Press",
+        "url": "https://www.europapress.es/nacional/noticia-uco-cree-bolanos-pudo-participar-acciones-caso-leire-porque-imputado-dijo-sanchez-ordeno-20261202162701.html"
+      },
+      {
+        "name": "Canal Sur",
+        "url": "https://www.canalsur.es/noticias/espana/uco-cree-bolanos-pudo-participar_1_1458579.html"
+      }
+    ],
+    "published_at": "2026-12-02",
+    "event_date": null,
+    "editorial_note": null,
+    "image_url": null,
+    "image_caption": null,
+    "status": "published"
+  },
+  {
+    "id": "chat-2026-12-02-2",
+    "origin": "chat",
+    "story_date": "2026-12-02",
+    "slot": 2,
+    "title": "Lo que esconde el día 2",
+    "headline": "«Tengo que parar otro incendio»: los mensajes sobre los padres de Sánchez y Playbol",
+    "summary": "El informe de la UCO recoge que el 6 de septiembre de 2024 Leire Díez escribió a un interlocutor que tenía que «parar otro incendio», esta vez relacionado con «los padres del one». Ese mismo día, Javier Pérez Dolset anotó una referencia a la empresa Playbol y sus subvenciones y escribió que había oído que Miguel Bernard preparaba una querella contra los padres de Sánchez y la empresa. La UCO relaciona los mensajes por su coincidencia temporal y temática. La cobertura del informe señala que no encontró referencias públicas a que la querella llegara a presentarse; por tanto, debe distinguirse una posible preparación de una acción judicial efectivamente interpuesta.",
+    "category": "investigacion",
+    "source_name": "La Voz de Galicia",
+    "source_url": "https://www.lavozdegalicia.es/noticia/espana/2026/12/02/claves-uco-investigar-papel-sanchez-trama-leire/00031796222967485773131.htm",
+    "related_sources": [
+      {
+        "name": "El Debate",
+        "url": "https://www.eldebate.com/espana/20261202/psoe-tambien-encargo-fontanera-proteger-padres-sanchez-no-trascendiera-empresa-habia-recibido-ayudas-publicas_487802_amp.html"
+      },
+      {
+        "name": "El Español",
+        "url": "https://www.elespanol.com/espana/20261203/episodios-uco-justifica-sanchez-conocedor-beneficiario-trama-leire/1003744481669_0.html"
+      }
+    ],
+    "published_at": "2026-12-02",
+    "event_date": "2024-09-06",
+    "editorial_note": null,
+    "image_url": null,
+    "image_caption": null,
+    "status": "published"
+  },
+  {
+    "id": "chat-2026-12-03-1",
+    "origin": "chat",
+    "story_date": "2026-12-03",
+    "slot": 1,
+    "title": "Lo que esconde el día 3",
+    "headline": "«Por orden del one»: la UCO recoge mensajes sobre las prioridades de Leire Díez",
+    "summary": "Al resumir el informe de la UCO, RTVE recoge una conversación del 13 de enero de 2025 en la que Leire Díez afirma que la prioridad de su actividad son las actuaciones sobre hidrocarburos «por orden del one». Los investigadores interpretan que la referencia al «one» alude a Pedro Sánchez. Se trata de un mensaje atribuido a Díez y de la interpretación policial sobre ese sobrenombre; no demuestra por sí solo que Sánchez impartiera directamente una orden ni que participara en las actuaciones.",
+    "category": "investigacion",
+    "source_name": "RTVE",
+    "source_url": "https://www.rtve.es/noticias/20261203/claves-informe-uco-sanchez-indicios-papel-trama-leire-diez-futuro-judicial/17342504.shtml",
+    "related_sources": [
+      {
+        "name": "La Voz de Galicia",
+        "url": "https://www.lavozdegalicia.es/noticia/espana/2026/12/02/claves-uco-investigar-papel-sanchez-trama-leire/00031796222967485773131.htm"
+      }
+    ],
+    "published_at": "2026-12-03",
+    "event_date": "2025-01-13",
+    "editorial_note": null,
+    "image_url": null,
+    "image_caption": null,
+    "status": "published"
+  },
+  {
+    "id": "chat-2026-12-03-2",
+    "origin": "chat",
+    "story_date": "2026-12-03",
+    "slot": 2,
+    "title": "Lo que esconde el día 3",
+    "headline": "Anticorrupción pide oír a Leire Díez, Cerdán y Pérez Dolset antes de decidir sobre Sánchez",
+    "summary": "La Fiscalía Anticorrupción pidió al juez Santiago Pedraz que tome declaración como investigados a Leire Díez, Santos Cerdán y Javier Pérez Dolset antes de decidir si procede elevar al Tribunal Supremo una exposición razonada sobre Pedro Sánchez, por su condición de aforado. Las fiscales consideran necesario agotar diligencias esenciales y escuchar primero a las personas cuyas conductas estarían vinculadas a los hechos analizados. La petición no supone que Sánchez haya sido imputado ni que el Supremo haya abierto una investigación contra él.",
+    "category": "investigacion",
+    "source_name": "RTVE",
+    "source_url": "https://www.rtve.es/noticias/20261203/anticorrupcion-sanchez-uco-supremo-leire-cerdan/17342861.shtml",
+    "related_sources": [
+      {
+        "name": "Europa Press",
+        "url": "https://www.europapress.es/nacional/noticia-anticorrupcion-pide-juez-tome-declaracion-cerdan-leire-diez-perez-dolset-antes-decidir-sanchez-20261203134742.html"
+      },
+      {
+        "name": "Cadena SER",
+        "url": "https://cadenaser.com/nacional/2026/12/03/la-fiscalia-anticorrupcion-pide-que-declaren-cerdan-leire-diez-y-perez-dolset-antes-de-decidir-sobre-la-investigacion-a-sanchez-que-propone-la-uco-cadena-ser/"
+      }
+    ],
+    "published_at": "2026-12-03",
+    "event_date": null,
+    "editorial_note": null,
+    "image_url": null,
+    "image_caption": null,
+    "status": "published"
+  },
+  {
+    "id": "chat-2026-12-04-1",
+    "origin": "chat",
+    "story_date": "2026-12-04",
+    "slot": 1,
+    "title": "Lo que esconde el día 4",
+    "headline": "La UCO incorpora dos reuniones de Leire Díez en Fiscalía entre los indicios que pide valorar",
+    "summary": "La Cadena SER informa de que la UCO incorpora dos reuniones de Leire Díez y el abogado Jacobo Teijelo con Diego Villafañe, entonces número dos de la Secretaría Técnica de la Fiscalía General del Estado, entre los indicios que presenta al juez. La propia UCO reconoce que no pudo determinar el contenido ni el resultado de esos encuentros. Villafañe y otra fiscal declararon ante Pedraz el 15 de julio y describieron las conversaciones como vagas, dispersas e intrascendentes; explicaron que fueron solicitadas por el abogado y que Díez apenas intervino. La existencia de las reuniones no acredita por sí misma una actuación irregular.",
+    "category": "investigacion",
+    "source_name": "Cadena SER",
+    "source_url": "https://cadenaser.com/nacional/2026/12/04/la-uco-incorpora-como-indicio-contra-sanchez-reuniones-de-leire-diez-que-la-fiscalia-califico-ante-pedraz-de-marcianas-cadena-ser/",
+    "related_sources": [],
+    "published_at": "2026-12-04",
+    "event_date": null,
+    "editorial_note": null,
+    "image_url": null,
+    "image_caption": null,
+    "status": "published"
+  }
+]
