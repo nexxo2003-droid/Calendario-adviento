@@ -182,7 +182,10 @@ function renderAdminLogin(message="") {
     });
     if (error) {
       button.disabled = false; button.textContent = "Entrar al panel";
-      adminNotice("No se ha podido iniciar sesión. Revisa las credenciales.", true);
+      const message = error.message === "Invalid login credentials"
+        ? "Supabase no reconoce esa combinación de correo y contraseña. Comprueba también que el usuario tenga el correo confirmado."
+        : (error.message || "No se ha podido iniciar sesión. Revisa el usuario y la contraseña.");
+      adminNotice(message, true);
       return;
     }
     await checkAdmin();
