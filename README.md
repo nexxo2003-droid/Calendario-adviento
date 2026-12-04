@@ -90,3 +90,8 @@ En **Authentication → URL Configuration**, añade la URL de GitHub Pages a las
 ## Nota editorial
 
 Una investigación abierta no equivale a una condena; una alegación o denuncia no es un hecho probado. Verifica los enlaces, las fechas y el estado procesal antes de aprobar cada publicación. Las notas satíricas se identificarán expresamente como tales.
+
+
+## Cadencia editorial diaria
+
+La revisión y actualización de las noticias se realizará cada día a las **14:00 (Europe/Madrid)**. Las propuestas se contrastarán y se someterán a aprobación editorial antes de publicarse; el calendario no publica noticias automáticamente por el mero hecho de llegar esa hora.
