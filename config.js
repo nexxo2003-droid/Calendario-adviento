@@ -1,7 +1,6 @@
-/* Configuración pública de Supabase.
-   URL y clave anon/publicable: pueden estar en el navegador porque RLS protege los datos.
-   NUNCA añadas service_role, contraseñas ni tokens privados en este archivo. */
+/* Clave pública de Supabase para el navegador.
+   Las políticas RLS protegen las tablas. Nunca pongas una secret key aquí. */
 window.CALENDAR_CONFIG = {
   SUPABASE_URL: "",
-  SUPABASE_ANON_KEY: ""
+  SUPABASE_PUBLISHABLE_KEY: ""
 };
