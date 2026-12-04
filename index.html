@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#172d2c">
+  <meta name="description" content="Calendario de Adviento del Delito. 24 ventanas a la actualidad, con contexto y fuentes.">
+  <title>Calendario de Adviento del Delito · 2026</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./config.js"></script>
+</head>
+<body>
+  <div class="snow snow-one" aria-hidden="true"></div>
+  <div class="snow snow-two" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="./"><span class="brand-mark">✦</span><span>EDICIÓN <strong>2026</strong></span></a>
+    <div class="topbar-right"><span class="live-date" id="live-date">DICIEMBRE · 2026</span><a class="admin-link" href="#admin">Acceso editorial ↗</a></div>
+  </header>
+  <main id="public-view">
+    <section class="intro">
+      <p class="eyebrow"><span class="eyebrow-line"></span> 24 ventanas · Una actualidad muy navideña <span class="eyebrow-line"></span></p>
+      <h1>Calendario de<br><em>Adviento del Delito</em></h1>
+      <p class="intro-copy">Cada día, una ventana a la actualidad. Abrimos cuando hay algo que merece contarse; cuando no, no rellenamos el calendario con humo.</p>
+      <div class="intro-meta"><span><i class="meta-dot"></i> Hasta dos publicaciones al día</span><span>✧ Fuentes y contexto en cada noticia</span></div>
+    </section>
+    <section class="village-wrap" aria-label="Calendario de adviento: pueblo navideño con 24 ventanas">
+      <div class="village-sky" aria-hidden="true"><span class="moon">☾</span><span class="star star-a">✦</span><span class="star star-b">·</span><span class="star star-c">✧</span><span class="star star-d">·</span><span class="star star-e">✦</span></div>
+      <div class="village-sign"><span>PLAZA DE DICIEMBRE</span><span class="sign-star">✳</span></div>
+      <div class="village" id="calendar-grid"></div>
+      <div class="village-ground" aria-hidden="true"><span class="fir fir-left">🌲</span><span class="fir fir-mid">🌲</span><span class="fir fir-right">🌲</span><span class="snowbank"></span></div>
+      <p class="village-caption"><span>❄</span> Las ventanas se desbloquean con la fecha de Madrid <span>❄</span></p>
+    </section>
+    <section class="legend"><span><i class="legend-window open"></i> Disponible</span><span><i class="legend-window sealed"></i> Cerrada</span><span><i class="legend-window story"></i> Con publicación</span></section>
+    <footer class="footer"><p>Un calendario satírico. Las investigaciones abiertas, denuncias y alegaciones se identificarán como tales: no son condenas ni hechos probados.</p><span>✦ DICIEMBRE 2026 ✦</span></footer>
+  </main>
+  <main id="admin-view" class="admin-view" hidden></main>
+  <dialog id="story-dialog" class="story-dialog" aria-labelledby="dialog-title"><form method="dialog"><button class="dialog-close" aria-label="Cerrar">×</button></form><div id="dialog-content"></div></dialog>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
