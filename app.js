@@ -126,7 +126,17 @@ function openDay(day) {
           '">' + escapeHTML(note) + '</div>' : "") + source;
     }).join('<hr class="story-divider">') + '</div>';
   }
-  $("#story-dialog").showModal();
+  const house = document.querySelector('.house:nth-child(' + day + ')');
+  const door = house?.querySelector('.window-door');
+  if (house && door) {
+    house.classList.add("opening");
+    window.setTimeout(() => {
+      house.classList.remove("opening");
+      $("#story-dialog").showModal();
+    }, 420);
+  } else {
+    $("#story-dialog").showModal();
+  }
 }
 
 function renderPublic() {
