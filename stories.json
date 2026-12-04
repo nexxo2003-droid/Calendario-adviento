@@ -61,20 +61,28 @@
     "story_date": "2026-12-03",
     "slot": 1,
     "title": "Lo que esconde el día 3",
-    "headline": "«Por orden del one»: la UCO recoge mensajes sobre las prioridades de Leire Díez",
-    "summary": "Al resumir el informe de la UCO, RTVE recoge una conversación del 13 de enero de 2025 en la que Leire Díez afirma que la prioridad de su actividad son las actuaciones sobre hidrocarburos «por orden del one». Los investigadores interpretan que la referencia al «one» alude a Pedro Sánchez. Se trata de un mensaje atribuido a Díez y de la interpretación policial sobre ese sobrenombre; no demuestra por sí solo que Sánchez impartiera directamente una orden ni que participara en las actuaciones.",
+    "headline": "Melilla: versiones enfrentadas sobre una posible investigación por injerencia marroquí en el 29N",
+    "summary": "Tras las elecciones generales del 29 de noviembre en Melilla, la agencia Colpisa publicó el 1 de diciembre que el CNI y servicios de información de las Fuerzas de Seguridad analizaban una posible injerencia de Marruecos. La información, atribuida a fuentes no identificadas, precisaba que no se investigaba un fraude electoral, sino si las autoridades marroquíes habrían facilitado deliberadamente el paso a Melilla de ciudadanos españoles residentes en Nador para votar. Sin embargo, RTVE Verifica recogió el 2 de diciembre que el Ministerio del Interior negaba que la Policía Nacional o la Guardia Civil hubieran abierto una investigación sobre irregularidades electorales y que la Guardia Civil afirmaba no tener información sobre esa investigación. La Delegación del Gobierno en Melilla también negó que las Fuerzas y Cuerpos de Seguridad investigasen el tránsito por Beni Enzar. El PP local indicó a RTVE que no había presentado una denuncia por irregularidades. Con la información pública disponible, no puede afirmarse que exista una investigación policial por fraude electoral ni que los votos fueran ilegales; la posible injerencia atribuida a servicios de inteligencia procede de fuentes no identificadas y está discutida por las autoridades consultadas.",
     "category": "investigacion",
-    "source_name": "RTVE",
-    "source_url": "https://www.rtve.es/noticias/20261203/claves-informe-uco-sanchez-indicios-papel-trama-leire-diez-futuro-judicial/17342504.shtml",
+    "source_name": "La Voz de Galicia / Colpisa",
+    "source_url": "https://www.lavozdegalicia.es/noticia/elecciones-29n/2026/12/01/cni-investiga-posible-injerencia-marruecos-elecciones-melilla-tras-entrada-masiva-votantes-residentes-nador/00031796121554086110828.htm",
     "related_sources": [
       {
-        "name": "La Voz de Galicia",
-        "url": "https://www.lavozdegalicia.es/noticia/espana/2026/12/02/claves-uco-investigar-papel-sanchez-trama-leire/00031796222967485773131.htm"
+        "name": "RTVE Verifica",
+        "url": "https://www.rtve.es/noticias/20261202/victoria-imprevista-psoe-melilla-sabemos-mensajes-hablan-fraude-injerencia-marroqui/17341712.shtml"
+      },
+      {
+        "name": "Maldita.es",
+        "url": "https://maldita.es/desinfo/20261202/voto-melilla-29n-preguntas-respuestas/"
+      },
+      {
+        "name": "Delegación del Gobierno en Melilla",
+        "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/melilla/actualidad/2026/12/2026-12-01_2"
       }
     ],
-    "published_at": "2026-12-03",
-    "event_date": "2025-01-13",
-    "editorial_note": null,
+    "published_at": "2026-12-02",
+    "event_date": "2026-11-29",
+    "editorial_note": "La existencia de una posible indagación de los servicios de inteligencia se atribuye a fuentes no identificadas. Interior, Guardia Civil y Delegación del Gobierno niegan una investigación policial sobre fraude o irregularidades electorales. No hay base en estas fuentes para afirmar que los votos fueran ilegales.",
     "image_url": null,
     "image_caption": null,
     "status": "published"
