@@ -42,7 +42,8 @@ const categoryLabel = category => ({
 const isHttps = value => {
   try { return new URL(value).protocol === "https:"; } catch { return false; }
 };
-const supabasePublicKey = () => CONFIG.SUPABASE_PUBLISHABLE_KEY || CONFIG.SUPABASE_ANON_KEY || "";\nconst isConfigured = () => Boolean(CONFIG.SUPABASE_URL && supabasePublicKey());
+const supabasePublicKey = () => CONFIG.SUPABASE_PUBLISHABLE_KEY || CONFIG.SUPABASE_ANON_KEY || "";
+const isConfigured = () => Boolean(CONFIG.SUPABASE_URL && supabasePublicKey());
 
 async function connectSupabase() {
   if (!isConfigured()) return false;
