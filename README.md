@@ -51,18 +51,18 @@ El correo se usa para autenticar en Supabase. No se guarda en las publicaciones 
 
 ## 4. Conectar Supabase al frontend
 
-En Supabase, abre **Project Settings → API** (o **API Keys**) y copia el Project URL y la clave pública anon / publishable.
+En Supabase, abre **Project Settings → API** (o **API Keys**) y copia el Project URL y la clave pública publishable.
 
 Edita config.js en GitHub:
 
     window.CALENDAR_CONFIG = {
       SUPABASE_URL: "https://TU-PROYECTO.supabase.co",
-      SUPABASE_ANON_KEY: "TU_CLAVE_PUBLICA_ANON"
+      SUPABASE_PUBLISHABLE_KEY: "sb_publishable_…"
     };
 
 Guarda el cambio en la rama main. El workflow volverá a publicar el sitio.
 
-**Importante:** la clave anon / publishable está diseñada para utilizarse en frontend y está limitada por las políticas RLS. Nunca pongas la clave service_role, contraseñas ni tokens privados en config.js o en GitHub.
+**Importante:** la clave publishable está diseñada para utilizarse en frontend y está limitada por las políticas RLS. Nunca pongas la clave service_role, contraseñas ni tokens privados en config.js o en GitHub.
 
 En **Authentication → URL Configuration**, añade la URL de GitHub Pages a las redirect URLs permitidas para el proyecto Supabase.
 
