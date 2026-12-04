@@ -95,3 +95,10 @@ Una investigación abierta no equivale a una condena; una alegación o denuncia 
 ## Cadencia editorial diaria
 
 La revisión y actualización de las noticias se realizará cada día a las **14:00 (Europe/Madrid)**. Las propuestas se contrastarán y se someterán a aprobación editorial antes de publicarse; el calendario no publica noticias automáticamente por el mero hecho de llegar esa hora.
+
+
+## Publicaciones gestionadas desde este chat
+
+Las noticias que se aprueban expresamente en ChatGPT se almacenan en el archivo stories.json y se cargan en el calendario público junto con las publicaciones creadas desde el panel de Supabase. También aparecen en el panel editorial identificadas como **Gestión desde este chat**; son de solo lectura desde el panel. Para corregirlas, retirarlas o sustituirlas, el usuario lo solicita en esta conversación y el cambio se realiza en GitHub. Cada commit vuelve a desplegar la web mediante GitHub Pages.
+
+La revisión diaria está programada a las **14:00 (Europe/Madrid)** en esta misma conversación. La automatización propone las noticias y espera una aprobación expresa; no publica por sí sola.
