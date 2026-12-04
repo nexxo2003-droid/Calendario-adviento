@@ -13,6 +13,7 @@ const seedStory = {
 
 let supabase = null;
 let stories = [];
+let siteStories = [];
 let editingId = null;
 
 const $ = (selector, root = document) => root.querySelector(selector);
@@ -54,12 +55,33 @@ async function connectSupabase() {
   return true;
 }
 
+async function loadSiteStories() {
+  try {
+    const response = await fetch("./stories.json", { cache: "no-store" });
+    if (!response.ok) throw new Error("No se pudo cargar stories.json");
+    const data = await response.json();
+    siteStories = Array.isArray(data) ? data.map(story => ({ ...story, origin: "chat" })) : [];
+  } catch (error) {
+    console.warn("No se pudieron cargar las publicaciones gestionadas desde el chat.", error);
+    siteStories = [];
+  }
+}
+function mergeStories(databaseStories = [], managedStories = siteStories) {
+  const bySlot = new Map();
+  [...databaseStories, ...managedStories].forEach(story => {
+    bySlot.set(story.story_date + ":" + story.slot, story);
+  });
+  return [...bySlot.values()].sort((a,b) =>
+    a.story_date.localeCompare(b.story_date) || a.slot - b.slot
+  );
+}
 async function loadPublicStories() {
-  if (!supabase) { stories = [seedStory]; return; }
+  await loadSiteStories();
+  if (!supabase) { stories = mergeStories([seedStory], siteStories); return; }
   const { data, error } = await supabase.from("stories").select("*")
     .eq("status","published").order("story_date").order("slot");
   if (error) throw error;
-  stories = data || [];
+  stories = mergeStories(data || [], siteStories);
 }
 
 function renderCalendar() {
@@ -109,10 +131,18 @@ function openDay(day) {
       const image = story.image_url && isHttps(story.image_url)
         ? '<img class="story-image" src="' + escapeHTML(story.image_url) + '" alt="' +
           escapeHTML(story.image_caption || story.headline) + '" loading="lazy">' : "";
-      const source = story.source_url && isHttps(story.source_url)
-        ? '<a class="source-link" href="' + escapeHTML(story.source_url) +
-          '" target="_blank" rel="noopener noreferrer">Consultar fuente: ' +
-          escapeHTML(story.source_name || "Abrir fuente") + ' ↗</a>' : "";
+      const sourceItems = [];
+      if (story.source_url && isHttps(story.source_url)) {
+        sourceItems.push({ name: story.source_name || "Fuente principal", url: story.source_url });
+      }
+      (Array.isArray(story.related_sources) ? story.related_sources : []).forEach(item => {
+        if (item && item.name && isHttps(item.url)) sourceItems.push(item);
+      });
+      const source = sourceItems.map(item =>
+        '<a class="source-link" href="' + escapeHTML(item.url) +
+        '" target="_blank" rel="noopener noreferrer">Fuente: ' +
+        escapeHTML(item.name) + ' ↗</a>'
+      ).join("");
       const eventDate = story.event_date && story.event_date !== story.published_at
         ? '<span>Hechos: ' + escapeHTML(dateLabel(story.event_date)) + '</span>' : "";
       const note = legalNote(story);
@@ -194,22 +224,26 @@ function renderAdminLogin(message="") {
 
 function storyRows(allStories) {
   if (!allStories.length) return '<p>Todavía no hay publicaciones guardadas.</p>';
-  return allStories.slice().sort((a,b) => b.story_date.localeCompare(a.story_date) || a.slot-b.slot).map(story =>
-    '<div class="story-row"><div><h3>' + escapeHTML(story.headline) +
-    '<span class="pill ' + (story.status === "published" ? "published" : "") + '">' +
-    (story.status === "published" ? "Publicado" : "Borrador") + '</span></h3><p>' +
-    escapeHTML(dateLabel(story.story_date)) + ' · Ventana ' + story.slot + ' · ' +
-    escapeHTML(categoryLabel(story.category)) + '</p></div><div class="row-actions">' +
-    '<button class="secondary-button" type="button" data-edit="' + story.id + '">Editar</button>' +
-    (story.status === "draft" ? '<button class="primary-button" type="button" data-publish="' + story.id + '">Aprobar y publicar</button>' : '') +
-    '<button class="danger-button" type="button" data-delete="' + story.id + '">Eliminar</button></div></div>'
-  ).join("");
+  return allStories.slice().sort((a,b) => b.story_date.localeCompare(a.story_date) || a.slot-b.slot).map(story => {
+    const managedFromChat = story.origin === "chat";
+    const actions = managedFromChat
+      ? '<span class="pill">Gestión desde este chat</span>'
+      : '<button class="secondary-button" type="button" data-edit="' + story.id + '">Editar</button>' +
+        (story.status === "draft" ? '<button class="primary-button" type="button" data-publish="' + story.id + '">Aprobar y publicar</button>' : '') +
+        '<button class="danger-button" type="button" data-delete="' + story.id + '">Eliminar</button>';
+    return '<div class="story-row"><div><h3>' + escapeHTML(story.headline) +
+      '<span class="pill ' + (story.status === "published" ? "published" : "") + '">' +
+      (story.status === "published" ? "Publicado" : "Borrador") + '</span></h3><p>' +
+      escapeHTML(dateLabel(story.story_date)) + ' · Ventana ' + story.slot + ' · ' +
+      escapeHTML(categoryLabel(story.category)) + '</p></div><div class="row-actions">' + actions + '</div></div>';
+  }).join("");
 }
 
 async function fetchAdminStories() {
   const { data, error } = await supabase.from("stories").select("*").order("story_date").order("slot");
   if (error) throw error;
-  stories = data || [];
+  await loadSiteStories();
+  stories = mergeStories(data || [], siteStories);
 }
 function renderAdminPanel() {
   const inner = '<section class="admin-card"><h2 id="form-heading">Nueva publicación</h2>' +
