@@ -42,12 +42,12 @@ const categoryLabel = category => ({
 const isHttps = value => {
   try { return new URL(value).protocol === "https:"; } catch { return false; }
 };
-const isConfigured = () => Boolean(CONFIG.SUPABASE_URL && CONFIG.SUPABASE_ANON_KEY);
+const supabasePublicKey = () => CONFIG.SUPABASE_PUBLISHABLE_KEY || CONFIG.SUPABASE_ANON_KEY || "";\nconst isConfigured = () => Boolean(CONFIG.SUPABASE_URL && supabasePublicKey());
 
 async function connectSupabase() {
   if (!isConfigured()) return false;
   const { createClient } = await import("https://esm.sh/@supabase/supabase-js@2");
-  supabase = createClient(CONFIG.SUPABASE_URL, CONFIG.SUPABASE_ANON_KEY, {
+  supabase = createClient(CONFIG.SUPABASE_URL, supabasePublicKey(), {
     auth: { persistSession:true, autoRefreshToken:true, detectSessionInUrl:true }
   });
   return true;
